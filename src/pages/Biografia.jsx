@@ -109,8 +109,29 @@ function Biografia() {
 
       <h3>Algunas distinciones</h3>
       <ul>
+        {/* <li>
+          <p>2026 - Recibe Orden <b>"Universidad Yacambú"</b>, en su Primera Clase, Cabudare, Edo. Lara.</p>
+        </li> */}
         <li>
-          <p>2026 - Recibe Orden "Universidad Yacambú", en su Primera Clase</p>
+          <p>2007 - Galardón <b>"Homenaje al Talento Barquisimetano</b>, Instituto Pedagógico "Luis Beltrán Prieto Figueroa", Barquisimeto, Edo. Lara.</p>
+        </li>
+        <li>
+          <p>2006 - Epónimo de Todos los Egresados de la XXV Promoción, Universidad Yacambú, Barquisimeto, Edo. Lara.</p>
+        </li>
+        <li>
+          <p>2004 - Reconocimiento <b>"Conociendo Nuestras Raíces"</b>, Universidad Centro Occidental Lisandro Alvarado (UCLA), Barquisimeto, Edo. Lara.</p>
+        </li>
+        <li>
+          <p>Recibe Diploma <b>"Homenaje del Pueblo Limonense"</b>, Alcaldía del Municipio Mario Briceño Iragorry, El Limón, Edo. Aragua.</p>
+        </li>
+        <li>
+          <p>2001 - <b>Embajador Cultural del Estado Lara</b></p>
+        </li>
+        <li>
+          <p>1999 - Recibe Orden <b>"General Juan Jacinto Lara"</b> en su Primera Clase, otorgada por el gobernador del estado, Barquisimeto, Edo. Lara.</p>
+        </li>
+        <li>
+          <p>1994 - <b>Premio Nacional de Folklore</b> en su Única Clase, otorgado por el Grupo Cultural Tintorero, Barquisimeto, Edo. Lara</p>
         </li>
       </ul>
 
