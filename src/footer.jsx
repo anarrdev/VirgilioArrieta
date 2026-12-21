@@ -6,8 +6,10 @@ function Footer() {
       <div className="d-flex justify-content-between align-items-center p-2">
 
         <p className="m-0">© 2025 Virgilio Arrieta</p>
+ 
+        <p className="m-0">Página oficial en constante creimiento</p>
         
-        <RedesSociales size={6}/>
+        <RedesSociales size={5}/>
         
       </div>
     </div>
