@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 
 import Navbar from './navbar'
 import Footer from './footer'
@@ -13,6 +13,7 @@ function App() {
       <Navbar />
 
       <Routes>
+        <Route path="*" element={<Navigate to="/" />} />
         <Route path='/' element={<Home />} />
         <Route path='/biografia' element={<Biografia />} />
         <Route path='/musica' element={<Musica />} />
