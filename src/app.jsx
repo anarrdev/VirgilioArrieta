@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 
 import Navbar from './navbar'
 import Footer from './footer'
@@ -13,8 +13,8 @@ function App() {
       <Navbar />
 
       <Routes>
-        <Route path="*" element={<Navigate to="/" />} />
         <Route path='/' element={<Home />} />
+        <Route path="*" element={<Navigate to="/" />} />
         <Route path='/biografia' element={<Biografia />} />
         <Route path='/musica' element={<Musica />} />
       </Routes>
