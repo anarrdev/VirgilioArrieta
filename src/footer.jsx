@@ -7,7 +7,7 @@ function Footer() {
 
         <p className="m-0">© 2025 Virgilio Arrieta</p>
  
-        <p className="m-0">Página oficial en constante creimiento</p>
+        <p className="m-0">Página oficial en constante crecimiento</p>
         
         <RedesSociales size={5}/>
         

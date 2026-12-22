@@ -13,6 +13,7 @@ function App() {
       <Navbar />
 
       <Routes>
+        <Route path="*" element={<Navigate to="/" />} />
         <Route path='/' element={<Home />} />
         <Route path='/biografia' element={<Biografia />} />
         <Route path='/musica' element={<Musica />} />
