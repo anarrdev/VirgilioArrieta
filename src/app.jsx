@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 
 import Navbar from './navbar'
 import Footer from './footer'
@@ -9,18 +9,20 @@ import Musica from './pages/Musica'
 
 function App() {
   return (
-    <BrowserRouter>
-      <Navbar />
+    <HashRouter>
+      <div className='pagina-general'>
+        <Navbar />
 
-      <Routes>
-        <Route path="*" element={<Navigate to="/" />} />
-        <Route path='/' element={<Home />} />
-        <Route path='/biografia' element={<Biografia />} />
-        <Route path='/musica' element={<Musica />} />
-      </Routes>
+        <Routes>
+          <Route path="*" element={<Navigate to="/" />} />
+          <Route path='/' element={<Home />} />
+          <Route path='/biografia' element={<Biografia />} />
+          <Route path='/musica' element={<Musica />} />
+        </Routes>
 
-      <Footer />
-    </BrowserRouter>
+        <Footer />
+      </div>
+    </HashRouter>
   )
 }
 
