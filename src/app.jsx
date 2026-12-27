@@ -10,16 +10,18 @@ import Musica from './pages/Musica'
 function App() {
   return (
     <HashRouter>
-      <Navbar />
+      <div className='pagina-general'>
+        <Navbar />
 
-      <Routes>
-        <Route path='/' element={<Home />} />
-        <Route path="*" element={<Navigate to="/" />} />
-        <Route path='/biografia' element={<Biografia />} />
-        <Route path='/musica' element={<Musica />} />
-      </Routes>
+        <Routes>
+          <Route path="*" element={<Navigate to="/" />} />
+          <Route path='/' element={<Home />} />
+          <Route path='/biografia' element={<Biografia />} />
+          <Route path='/musica' element={<Musica />} />
+        </Routes>
 
-      <Footer />
+        <Footer />
+      </div>
     </HashRouter>
   )
 }
