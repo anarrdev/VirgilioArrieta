@@ -4,6 +4,7 @@ import muralUcla from "../assets/MuralOriginalUCLA.webp"
 import vaTaller from "../assets/VAtaller.webp"
 
 function Home() {
+  
   return (
     <div>
       {/* Imagen del Banner */}
