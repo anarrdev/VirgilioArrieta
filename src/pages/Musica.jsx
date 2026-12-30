@@ -3,7 +3,10 @@ import CardDisco from "../Elements/CardDisco"
 import PortadaUCYUE from "../assets/UnCaminoYUnaEstrella.webp"
 import PortadaACYS from "../assets/ArcillaCaminoYSol.webp"
 
+import { listaCancionesACYS } from "../data/DataACYS";
+
 function Musica() {
+
     return (
         <div>
             <h2>Música - Discografía</h2>
@@ -34,20 +37,7 @@ function Musica() {
                 <CardDisco
                     img={PortadaACYS}
                     title="Arcilla, Camino y Sol"
-                    songs={[
-                        "Con alma de cantor",
-                        "Lara es una sola",
-                        "Yo que no he nacido aquí",
-                        "El carretero",
-                        "Sanare",
-                        "Las cosas bellas de Lara",
-                        "Arcilla camino y sol",
-                        "Bajo la neblina",
-                        "Gracias papá",
-                        "Un larense canta",
-                        "Como luna de abril",
-                        "Tierra bendita"
-                    ]}
+                    songs={listaCancionesACYS}
                 />
 
             </div>

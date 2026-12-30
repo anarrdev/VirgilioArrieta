@@ -7,7 +7,10 @@ import Home from './pages/Home'
 import Biografia from './pages/Biografia'
 import Musica from './pages/Musica'
 
+import PaginaCancion from './Elements/PaginaCancion'
+
 function App() {
+  
   return (
     <HashRouter>
       <div className='pagina-general'>
@@ -18,6 +21,8 @@ function App() {
           <Route path='/' element={<Home />} />
           <Route path='/biografia' element={<Biografia />} />
           <Route path='/musica' element={<Musica />} />
+          
+          <Route path="/cancion/:slug" element={<PaginaCancion/>} />
         </Routes>
 
         <Footer />
