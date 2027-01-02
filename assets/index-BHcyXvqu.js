@@ -12,483 +12,910 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
           A lo largo de su vida ha construido una obra amplia y diversa: como pintor ha explorado distintos lenguajes visuales, y como compositor ha creado más de 300 canciones interpretadas por reconocidos artistas nacionales e internacionales.
 
-          Su trabajo ha trascendido fronteras, consolidándolo como un embajador de la identidad cultural venezolana. Conocer su historia es adentrarse en el recorrido de un artista que ha hecho del arte una forma de vida, uniendo emoción, creatividad y compromiso cultural en cada una de sus obras.`})]})]})}function qn(){return(0,R.jsxs)(`div`,{className:`container mt-2`,children:[(0,R.jsx)(`h2`,{children:`Vida y obra de un Creador Integral`}),(0,R.jsxs)(`p`,{children:[`Virgilio Arrieta nació el `,(0,R.jsx)(`b`,{children:`14 de abril de 1955 en El Limón`}),`, un pintoresco valle del estado Aragua, Venezuela. Este lugar, conocido por su rica naturaleza y sus faenas agrícolas centradas en la producción de caña de azúcar, moldeó su carácter y creatividad. Fue allí, en un entorno rural junto a sus padres y seis hermanos, donde transcurrieron los años más formativos de su vida. La conexión con esta tierra fértil y su vida sencilla marcó profundamente su sensibilidad artística.`]}),(0,R.jsx)(`blockquote`,{className:`blockquote cita`,children:(0,R.jsx)(`p`,{children:`"Lo que ahora soy es producto de esa niñez"`})}),(0,R.jsxs)(`p`,{children:[`Desde muy pequeño, Virgilio mostró una marcada inclinación hacia las artes, especialmente la pintura y la música. Con tan solo 11 años, demostró su osadía artística al organizar su primera exposición de manera autodidacta, utilizando la cerca de un parque infantil de la `,(0,R.jsx)(`strong`,{children:`Plaza Bolívar de El Limón`}),` para mostrar sus pinturas durante su reinauguración. Este gesto audaz atrajo la atención del gobernador, quien no solo adquirió una de sus obras, sino que también le otorgó una beca de estudios.`]}),(0,R.jsx)(`p`,{children:`Este evento fortuito marcó el inicio de su camino artístico, una senda que seguiría explorando con pasión y determinación.`}),(0,R.jsx)(`h3`,{children:`Juventud y Formación Dual`}),(0,R.jsx)(`p`,{children:`Durante su adolescencia, Virgilio continuó cultivando su amor por las artes mientras cumplía con sus estudios formales. A los 19 años se trasladó a Barquisimeto para estudiar Contaduría Pública y Finanzas en la universidad, una decisión que le permitió desarrollar una formación académica sólida. Sin embargo, nunca perdió de vista su verdadero llamado: el arte y la música.`}),(0,R.jsx)(`p`,{children:`En paralelo a sus estudios universitarios, participó en talleres de formación artística y asistió a salones de arte, donde fue perfeccionando su técnica. Este período de su vida fue clave para equilibrar su lado académico con su crecimiento creativo, sentando las bases para lo que se convertiría en una carrera multifacética y profundamente comprometida con la expresión artística.`}),(0,R.jsx)(`h3`,{children:`Entrega Plena al Arte y la Música`}),(0,R.jsxs)(`p`,{children:[`En 1990, Arrieta tomó una decisión que transformaría por completo el rumbo de su vida: dejó atrás su carrera como contador y auditor, profesión que ejerció durante varios años en diversas empresas del centro occidente venezolano, para entregarse plenamente al arte y la música, convencido de que allí residía su verdadera vocación. Ya instalado en Barquisimeto, abrió la `,(0,R.jsx)(`strong`,{children:`Galería “Aguatinta”`}),`, un pequeño pero vibrante espacio creativo ubicado dentro de la reconocida tienda `,(0,R.jsx)(`strong`,{children:`Maxxis`}),`, que pronto se convirtió en el núcleo de su actividad artística.`]}),(0,R.jsx)(`p`,{children:`En ese entorno íntimo y efervescente, Arrieta exploró con profundidad una amplia variedad de técnicas: trabajó con carboncillo, lápices de colores, tizas, ceras y lápices al óleo, así como con tinta, experimentando con texturas, contrastes y gestualidades que enriquecieron su lenguaje visual. Fue también allí donde consolidó su dominio del retrato, un género que interpreta con precisión técnica, fuerza expresiva y una sensibilidad que distingue cada una de sus obras.`}),(0,R.jsx)(`h3`,{children:`Exploraciones Creativas`}),(0,R.jsxs)(`p`,{children:[`El año 1993 marcó un hito importante en su trayectoria artística con la presentación de su primera gran propuesta, `,(0,R.jsx)(`strong`,{children:`“Entre Peces, Lunas y Soles”`}),`. Esta serie de obras figurativas le otorgó un reconocimiento nacional considerable, consolidándolo como un artista versátil y visionario. Las críticas positivas no fueron suficientes para detener su inquietud creativa; al contrario, Arrieta buscó ir más allá de las formas tradicionales.`]}),(0,R.jsx)(`p`,{children:`En su afán por capturar la esencia de las emociones humanas, comenzó a distanciarse del realismo convencional y a explorar un lenguaje artístico más simbólico y minimalista. Este enfoque lo llevó a sintetizar las formas, desarrollando un estilo caracterizado por personajes unilineales, de doble rostro, expresivas miradas y composiciones que relataban narrativas poéticas. Sus obras buscaban no solo impactar visualmente, sino también resonar en lo más profundo del espectador.`}),(0,R.jsx)(`blockquote`,{className:`blockquote cita`,children:(0,R.jsx)(`p`,{children:`“Desde la belleza externa del humano, voy en la búsqueda de la belleza interna.”`})}),(0,R.jsx)(`p`,{children:`A lo largo de su trayectoria, ha demostrado ser un creador en constante transformación, comprometido con la búsqueda de un lenguaje artístico propio. Su obra, arraigada en la sensibilidad humana y en las emociones más universales, trasciende fronteras y géneros, dejando un impacto imborrable tanto en el arte como en la música.`}),(0,R.jsx)(`h3`,{children:`La Música: Una Carrera Prolífica y Cultural`}),(0,R.jsxs)(`p`,{children:[`La música, siempre presente en su vida, fue otro de los pilares fundamentales de su obra. Virgilio Arrieta compuso más de trescientas canciones que han sido interpretadas por artistas nacionales e internacionales como `,(0,R.jsx)(`strong`,{children:`Simón Díaz, Oscar D’León, Serenata Guayanesa, María Rivas, Neguito Borjas, Gualberto Ibarreto`}),` y muchos otros. Sus letras, cargadas de lirismo y sensibilidad, celebran la cultura y las tradiciones venezolanas.`]}),(0,R.jsxs)(`p`,{children:[`Producciones como `,(0,R.jsx)(`strong`,{children:`“El Canto del Pueblo II”, “Lo Nuestro es lo Mejor II”, “Agua Bendita”, “Corazón Venezolano”, “El Tiquititaqui del Tambor”, “Falta por Cantarle a Tanta Gente”, “El Amor es la Vida”, “Arcilla Camino y Sol”, y “Si Así Llueve Que No Escampe”`}),` destacan entre sus contribuciones al acervo musical venezolano. Estas producciones no solo muestran su versatilidad como compositor, sino también su capacidad para abordar temas que resuenan profundamente con la identidad nacional.`]}),(0,R.jsx)(`h3`,{children:`“Lo Nuestro es lo Mejor”: Un Tributo a la Música Venezolana`}),(0,R.jsx)(`p`,{children:`La trayectoria musical de Virgilio Arrieta alcanzó un nuevo nivel de reconocimiento con el éxito de sus composiciones, que comenzaron a ser grabadas por destacados artistas de diversos géneros musicales. Este logro no solo aumentó su visibilidad en la industria, sino que también consolidó su reputación como un compositor talentoso y versátil. Su capacidad para crear letras profundas y melodías cautivadoras atrajo a intérpretes consagrados, quienes vieron en sus obras una oportunidad para enriquecer sus propios repertorios.`}),(0,R.jsxs)(`p`,{children:[`En este contexto, surgió uno de los proyectos más emblemáticos de su carrera: la gira nacional `,(0,R.jsx)(`strong`,{children:`“Lo Nuestro es lo Mejor”`}),`, organizada en colaboración con `,(0,R.jsx)(`strong`,{children:`Empresas Polar`}),`. Este evento fue mucho más que una serie de conciertos; se convirtió en un homenaje a la música venezolana y en un punto de encuentro cultural. La gira reunió a numerosos artistas que habían interpretado las canciones de Arrieta, transformando cada presentación en una celebración colectiva del talento y las tradiciones musicales del país.`]}),(0,R.jsx)(`p`,{children:`El éxito de la gira fue rotundo. Las multitudes que acudían a cada concierto reflejaban el entusiasmo y el aprecio por el arte de Arrieta y los intérpretes que lo acompañaban. Cada actuación no solo reforzaba el vínculo entre el artista y su público, sino que también dejaba una huella imborrable en la escena musical venezolana de la época.`}),(0,R.jsxs)(`p`,{children:[(0,R.jsx)(`strong`,{children:`“Lo Nuestro es lo Mejor”`}),` no solo destacó el legado de Arrieta como compositor, sino que también subrayó su compromiso con la cultura local, convirtiéndose en un testimonio del impacto de su obra en la identidad musical de Venezuela.`]}),(0,R.jsx)(`h3`,{children:`Reconocimiento Internacional y Embajador Cultural`}),(0,R.jsxs)(`p`,{children:[`En 1995, Virgilio Arrieta fue invitado a participar en la prestigiosa gira `,(0,R.jsx)(`strong`,{children:`“Música y Colores de Venezuela” en Italia`}),`, un evento que lo posicionó como un embajador de la cultura venezolana en el ámbito internacional. Durante esta gira, presentó un repertorio cuidadosamente seleccionado, que exaltaba las tradiciones culturales y musicales de su país. Las letras de sus canciones, profundamente inspiradas en vivencias personales, así como en las costumbres y tradiciones de los pueblos venezolanos, resonaron con un público diverso que recibió su trabajo con entusiasmo y admiración.`]}),(0,R.jsx)(`p`,{children:`Cada interpretación estuvo impregnada de un fuerte sentimiento venezolano, logrando transmitir la esencia y el espíritu del país a través de su música. Sus melodías, cargadas de lirismo y emotividad, reflejaban la diversidad cultural, la rica historia y el vibrante folclore de Venezuela. La conexión entre Arrieta y el público italiano fue palpable, convirtiendo cada presentación en una experiencia inolvidable que celebraba el colorido y la profundidad de la música venezolana.`}),(0,R.jsxs)(`p`,{children:[`Tres años más tarde, en 1998, Arrieta amplió aún más su impacto internacional al viajar al `,(0,R.jsx)(`strong`,{children:`Reino Unido`}),` bajo el patrocinio de `,(0,R.jsx)(`strong`,{children:`British Petroleum`}),`. Participó en el prestigioso `,(0,R.jsx)(`strong`,{children:`Festival de Aberdeen en Escocia`}),` y en el emblemático `,(0,R.jsx)(`strong`,{children:`Bolívar Hall de Londres`}),`, dos escenarios que le ofrecieron la oportunidad de llevar su música a nuevas audiencias. Estas presentaciones permitieron a Arrieta compartir la riqueza cultural venezolana con públicos de diferentes contextos, reafirmando su compromiso de actuar como un puente entre culturas.`]}),(0,R.jsx)(`p`,{children:`En cada una de estas experiencias internacionales, Arrieta no solo mostró su talento como músico y compositor, sino también su capacidad para capturar la esencia de Venezuela y presentarla de manera universal. Estas giras no fueron simplemente eventos artísticos; representaron un testimonio de la capacidad transformadora del arte, capaz de conectar culturas, emocionar audiencias y celebrar la identidad venezolana en escenarios globales.`}),(0,R.jsx)(`h3`,{children:`El Alma de los Pueblos y Su Aporte a la Cultura Popular`}),(0,R.jsxs)(`p`,{children:[`Como locutor certificado desde 1992, Virgilio Arrieta dirigió durante siete años el programa `,(0,R.jsx)(`strong`,{children:`“El Alma de los Pueblos”`}),` en `,(0,R.jsx)(`strong`,{children:`Promar Televisión`}),`, un espacio dedicado a la promoción de la cultura y la música venezolana. Además, participó como jurado en eventos internacionales, como el `,(0,R.jsx)(`strong`,{children:`Festival de Villavicencio`}),` en Colombia (1997), y lideró proyectos innovadores como la creación de agrupaciones musicales juveniles como `,(0,R.jsx)(`strong`,{children:`Bahareque, Santoral y Aguamiel`}),`, con quienes grabó 32 de sus composiciones.`]}),(0,R.jsx)(`h3`,{children:`Un Legado Artístico y Humano`}),(0,R.jsx)(`p`,{children:`En su faceta como artista plástico, Arrieta exploró diversas formas de expresión, llevando su obra más allá del caballete para crear murales de gran escala, incluyendo uno que supera los 224 m². Su arte, profundamente humanista y poético, ha sido expuesto en Latinoamérica, Estados Unidos y Europa, logrando resonar con audiencias de distintas culturas. La unión de sus talentos como pintor, compositor y músico lo convierte en un creador integral.`}),(0,R.jsx)(`blockquote`,{className:`blockquote cita`,children:(0,R.jsx)(`p`,{children:`“Mis dibujos se convierten en canciones, y mis canciones se llenan de color. Es una relación necesaria e inevitable.”`})}),(0,R.jsx)(`p`,{children:`Virgilio Arrieta es un artista y cantautor cuya obra trasciende las fronteras de lo visual y lo sonoro. Su legado, profundamente arraigado en las tradiciones venezolanas, celebra la belleza de la vida cotidiana, la dualidad del ser humano y el poder del arte para conectar corazones y culturas. Su trayectoria, marcada por el amor a su país y su búsqueda constante de excelencia, lo consolida como una de las figuras más destacadas del panorama artístico y cultural venezolano.`}),(0,R.jsx)(`h3`,{children:`Algunas distinciones`}),(0,R.jsxs)(`ul`,{children:[(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`2007 - Galardón `,(0,R.jsx)(`b`,{children:`"Homenaje al Talento Barquisimetano`}),`, Instituto Pedagógico "Luis Beltrán Prieto Figueroa", Barquisimeto, Edo. Lara.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsx)(`p`,{children:`2006 - Epónimo de Todos los Egresados de la XXV Promoción, Universidad Yacambú, Barquisimeto, Edo. Lara.`})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`2004 - Reconocimiento `,(0,R.jsx)(`b`,{children:`"Conociendo Nuestras Raíces"`}),`, Universidad Centro Occidental Lisandro Alvarado (UCLA), Barquisimeto, Edo. Lara.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`Recibe Diploma `,(0,R.jsx)(`b`,{children:`"Homenaje del Pueblo Limonense"`}),`, Alcaldía del Municipio Mario Briceño Iragorry, El Limón, Edo. Aragua.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`2001 - `,(0,R.jsx)(`b`,{children:`Embajador Cultural del Estado Lara`})]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`1999 - Recibe Orden `,(0,R.jsx)(`b`,{children:`"General Juan Jacinto Lara"`}),` en su Primera Clase, otorgada por el gobernador del estado, Barquisimeto, Edo. Lara.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`1994 - `,(0,R.jsx)(`b`,{children:`Premio Nacional de Folklore`}),` en su Única Clase, otorgado por el Grupo Cultural Tintorero, Barquisimeto, Edo. Lara`]})})]})]})}function Jn({img:e,title:t,songs:n=[]}){return(0,R.jsx)(`div`,{className:`card disco-card m-1`,children:(0,R.jsxs)(`div`,{className:`card-body`,children:[(0,R.jsx)(`img`,{src:e,className:`card-img`,alt:t}),(0,R.jsx)(`h5`,{className:`mt-2 mb-0`,children:t}),(0,R.jsx)(`div`,{className:`list-group mt-2`,children:n.map(e=>(0,R.jsx)(Dn,{to:`/cancion/${e.slug}`,className:`list-group-item list-group-item-action`,children:e.titulo},e.slug))})]})})}var Yn=`/VirgilioArrieta/assets/UnCaminoYUnaEstrella-CpsHkz02.webp`,Xn=`/VirgilioArrieta/assets/ArcillaCaminoYSol-DD_mtSMk.webp`,Zn=[{slug:`con-alma-de-cantor`,imagen:Xn,titulo:`Con alma de cantor`,letra:`Tiene alma de cantor
-        De poeta de señor Don aire
-        Un constante soñador
-        Que no oculta el corazón a nadie
-        Siempre guarda una oración
-        Para llegar al creador y darle
-        Las gracias por la vida
+          Su trabajo ha trascendido fronteras, consolidándolo como un embajador de la identidad cultural venezolana. Conocer su historia es adentrarse en el recorrido de un artista que ha hecho del arte una forma de vida, uniendo emoción, creatividad y compromiso cultural en cada una de sus obras.`})]})]})}function qn(){return(0,R.jsxs)(`div`,{className:`container mt-2`,children:[(0,R.jsx)(`h2`,{children:`Vida y obra de un Creador Integral`}),(0,R.jsxs)(`p`,{children:[`Virgilio Arrieta nació el `,(0,R.jsx)(`b`,{children:`14 de abril de 1955 en El Limón`}),`, un pintoresco valle del estado Aragua, Venezuela. Este lugar, conocido por su rica naturaleza y sus faenas agrícolas centradas en la producción de caña de azúcar, moldeó su carácter y creatividad. Fue allí, en un entorno rural junto a sus padres y seis hermanos, donde transcurrieron los años más formativos de su vida. La conexión con esta tierra fértil y su vida sencilla marcó profundamente su sensibilidad artística.`]}),(0,R.jsx)(`blockquote`,{className:`blockquote cita`,children:(0,R.jsx)(`p`,{children:`"Lo que ahora soy es producto de esa niñez"`})}),(0,R.jsxs)(`p`,{children:[`Desde muy pequeño, Virgilio mostró una marcada inclinación hacia las artes, especialmente la pintura y la música. Con tan solo 11 años, demostró su osadía artística al organizar su primera exposición de manera autodidacta, utilizando la cerca de un parque infantil de la `,(0,R.jsx)(`strong`,{children:`Plaza Bolívar de El Limón`}),` para mostrar sus pinturas durante su reinauguración. Este gesto audaz atrajo la atención del gobernador, quien no solo adquirió una de sus obras, sino que también le otorgó una beca de estudios.`]}),(0,R.jsx)(`p`,{children:`Este evento fortuito marcó el inicio de su camino artístico, una senda que seguiría explorando con pasión y determinación.`}),(0,R.jsx)(`h3`,{children:`Juventud y Formación Dual`}),(0,R.jsx)(`p`,{children:`Durante su adolescencia, Virgilio continuó cultivando su amor por las artes mientras cumplía con sus estudios formales. A los 19 años se trasladó a Barquisimeto para estudiar Contaduría Pública y Finanzas en la universidad, una decisión que le permitió desarrollar una formación académica sólida. Sin embargo, nunca perdió de vista su verdadero llamado: el arte y la música.`}),(0,R.jsx)(`p`,{children:`En paralelo a sus estudios universitarios, participó en talleres de formación artística y asistió a salones de arte, donde fue perfeccionando su técnica. Este período de su vida fue clave para equilibrar su lado académico con su crecimiento creativo, sentando las bases para lo que se convertiría en una carrera multifacética y profundamente comprometida con la expresión artística.`}),(0,R.jsx)(`h3`,{children:`Entrega Plena al Arte y la Música`}),(0,R.jsxs)(`p`,{children:[`En 1990, Arrieta tomó una decisión que transformaría por completo el rumbo de su vida: dejó atrás su carrera como contador y auditor, profesión que ejerció durante varios años en diversas empresas del centro occidente venezolano, para entregarse plenamente al arte y la música, convencido de que allí residía su verdadera vocación. Ya instalado en Barquisimeto, abrió la `,(0,R.jsx)(`strong`,{children:`Galería “Aguatinta”`}),`, un pequeño pero vibrante espacio creativo ubicado dentro de la reconocida tienda `,(0,R.jsx)(`strong`,{children:`Maxxis`}),`, que pronto se convirtió en el núcleo de su actividad artística.`]}),(0,R.jsx)(`p`,{children:`En ese entorno íntimo y efervescente, Arrieta exploró con profundidad una amplia variedad de técnicas: trabajó con carboncillo, lápices de colores, tizas, ceras y lápices al óleo, así como con tinta, experimentando con texturas, contrastes y gestualidades que enriquecieron su lenguaje visual. Fue también allí donde consolidó su dominio del retrato, un género que interpreta con precisión técnica, fuerza expresiva y una sensibilidad que distingue cada una de sus obras.`}),(0,R.jsx)(`h3`,{children:`Exploraciones Creativas`}),(0,R.jsxs)(`p`,{children:[`El año 1993 marcó un hito importante en su trayectoria artística con la presentación de su primera gran propuesta, `,(0,R.jsx)(`strong`,{children:`“Entre Peces, Lunas y Soles”`}),`. Esta serie de obras figurativas le otorgó un reconocimiento nacional considerable, consolidándolo como un artista versátil y visionario. Las críticas positivas no fueron suficientes para detener su inquietud creativa; al contrario, Arrieta buscó ir más allá de las formas tradicionales.`]}),(0,R.jsx)(`p`,{children:`En su afán por capturar la esencia de las emociones humanas, comenzó a distanciarse del realismo convencional y a explorar un lenguaje artístico más simbólico y minimalista. Este enfoque lo llevó a sintetizar las formas, desarrollando un estilo caracterizado por personajes unilineales, de doble rostro, expresivas miradas y composiciones que relataban narrativas poéticas. Sus obras buscaban no solo impactar visualmente, sino también resonar en lo más profundo del espectador.`}),(0,R.jsx)(`blockquote`,{className:`blockquote cita`,children:(0,R.jsx)(`p`,{children:`“Desde la belleza externa del humano, voy en la búsqueda de la belleza interna.”`})}),(0,R.jsx)(`p`,{children:`A lo largo de su trayectoria, ha demostrado ser un creador en constante transformación, comprometido con la búsqueda de un lenguaje artístico propio. Su obra, arraigada en la sensibilidad humana y en las emociones más universales, trasciende fronteras y géneros, dejando un impacto imborrable tanto en el arte como en la música.`}),(0,R.jsx)(`h3`,{children:`La Música: Una Carrera Prolífica y Cultural`}),(0,R.jsxs)(`p`,{children:[`La música, siempre presente en su vida, fue otro de los pilares fundamentales de su obra. Virgilio Arrieta compuso más de trescientas canciones que han sido interpretadas por artistas nacionales e internacionales como `,(0,R.jsx)(`strong`,{children:`Simón Díaz, Oscar D’León, Serenata Guayanesa, María Rivas, Neguito Borjas, Gualberto Ibarreto`}),` y muchos otros. Sus letras, cargadas de lirismo y sensibilidad, celebran la cultura y las tradiciones venezolanas.`]}),(0,R.jsxs)(`p`,{children:[`Producciones como `,(0,R.jsx)(`strong`,{children:`“El Canto del Pueblo II”, “Lo Nuestro es lo Mejor II”, “Agua Bendita”, “Corazón Venezolano”, “El Tiquititaqui del Tambor”, “Falta por Cantarle a Tanta Gente”, “El Amor es la Vida”, “Arcilla Camino y Sol”, y “Si Así Llueve Que No Escampe”`}),` destacan entre sus contribuciones al acervo musical venezolano. Estas producciones no solo muestran su versatilidad como compositor, sino también su capacidad para abordar temas que resuenan profundamente con la identidad nacional.`]}),(0,R.jsx)(`h3`,{children:`“Lo Nuestro es lo Mejor”: Un Tributo a la Música Venezolana`}),(0,R.jsx)(`p`,{children:`La trayectoria musical de Virgilio Arrieta alcanzó un nuevo nivel de reconocimiento con el éxito de sus composiciones, que comenzaron a ser grabadas por destacados artistas de diversos géneros musicales. Este logro no solo aumentó su visibilidad en la industria, sino que también consolidó su reputación como un compositor talentoso y versátil. Su capacidad para crear letras profundas y melodías cautivadoras atrajo a intérpretes consagrados, quienes vieron en sus obras una oportunidad para enriquecer sus propios repertorios.`}),(0,R.jsxs)(`p`,{children:[`En este contexto, surgió uno de los proyectos más emblemáticos de su carrera: la gira nacional `,(0,R.jsx)(`strong`,{children:`“Lo Nuestro es lo Mejor”`}),`, organizada en colaboración con `,(0,R.jsx)(`strong`,{children:`Empresas Polar`}),`. Este evento fue mucho más que una serie de conciertos; se convirtió en un homenaje a la música venezolana y en un punto de encuentro cultural. La gira reunió a numerosos artistas que habían interpretado las canciones de Arrieta, transformando cada presentación en una celebración colectiva del talento y las tradiciones musicales del país.`]}),(0,R.jsx)(`p`,{children:`El éxito de la gira fue rotundo. Las multitudes que acudían a cada concierto reflejaban el entusiasmo y el aprecio por el arte de Arrieta y los intérpretes que lo acompañaban. Cada actuación no solo reforzaba el vínculo entre el artista y su público, sino que también dejaba una huella imborrable en la escena musical venezolana de la época.`}),(0,R.jsxs)(`p`,{children:[(0,R.jsx)(`strong`,{children:`“Lo Nuestro es lo Mejor”`}),` no solo destacó el legado de Arrieta como compositor, sino que también subrayó su compromiso con la cultura local, convirtiéndose en un testimonio del impacto de su obra en la identidad musical de Venezuela.`]}),(0,R.jsx)(`h3`,{children:`Reconocimiento Internacional y Embajador Cultural`}),(0,R.jsxs)(`p`,{children:[`En 1995, Virgilio Arrieta fue invitado a participar en la prestigiosa gira `,(0,R.jsx)(`strong`,{children:`“Música y Colores de Venezuela” en Italia`}),`, un evento que lo posicionó como un embajador de la cultura venezolana en el ámbito internacional. Durante esta gira, presentó un repertorio cuidadosamente seleccionado, que exaltaba las tradiciones culturales y musicales de su país. Las letras de sus canciones, profundamente inspiradas en vivencias personales, así como en las costumbres y tradiciones de los pueblos venezolanos, resonaron con un público diverso que recibió su trabajo con entusiasmo y admiración.`]}),(0,R.jsx)(`p`,{children:`Cada interpretación estuvo impregnada de un fuerte sentimiento venezolano, logrando transmitir la esencia y el espíritu del país a través de su música. Sus melodías, cargadas de lirismo y emotividad, reflejaban la diversidad cultural, la rica historia y el vibrante folclore de Venezuela. La conexión entre Arrieta y el público italiano fue palpable, convirtiendo cada presentación en una experiencia inolvidable que celebraba el colorido y la profundidad de la música venezolana.`}),(0,R.jsxs)(`p`,{children:[`Tres años más tarde, en 1998, Arrieta amplió aún más su impacto internacional al viajar al `,(0,R.jsx)(`strong`,{children:`Reino Unido`}),` bajo el patrocinio de `,(0,R.jsx)(`strong`,{children:`British Petroleum`}),`. Participó en el prestigioso `,(0,R.jsx)(`strong`,{children:`Festival de Aberdeen en Escocia`}),` y en el emblemático `,(0,R.jsx)(`strong`,{children:`Bolívar Hall de Londres`}),`, dos escenarios que le ofrecieron la oportunidad de llevar su música a nuevas audiencias. Estas presentaciones permitieron a Arrieta compartir la riqueza cultural venezolana con públicos de diferentes contextos, reafirmando su compromiso de actuar como un puente entre culturas.`]}),(0,R.jsx)(`p`,{children:`En cada una de estas experiencias internacionales, Arrieta no solo mostró su talento como músico y compositor, sino también su capacidad para capturar la esencia de Venezuela y presentarla de manera universal. Estas giras no fueron simplemente eventos artísticos; representaron un testimonio de la capacidad transformadora del arte, capaz de conectar culturas, emocionar audiencias y celebrar la identidad venezolana en escenarios globales.`}),(0,R.jsx)(`h3`,{children:`El Alma de los Pueblos y Su Aporte a la Cultura Popular`}),(0,R.jsxs)(`p`,{children:[`Como locutor certificado desde 1992, Virgilio Arrieta dirigió durante siete años el programa `,(0,R.jsx)(`strong`,{children:`“El Alma de los Pueblos”`}),` en `,(0,R.jsx)(`strong`,{children:`Promar Televisión`}),`, un espacio dedicado a la promoción de la cultura y la música venezolana. Además, participó como jurado en eventos internacionales, como el `,(0,R.jsx)(`strong`,{children:`Festival de Villavicencio`}),` en Colombia (1997), y lideró proyectos innovadores como la creación de agrupaciones musicales juveniles como `,(0,R.jsx)(`strong`,{children:`Bahareque, Santoral y Aguamiel`}),`, con quienes grabó 32 de sus composiciones.`]}),(0,R.jsx)(`h3`,{children:`Un Legado Artístico y Humano`}),(0,R.jsx)(`p`,{children:`En su faceta como artista plástico, Arrieta exploró diversas formas de expresión, llevando su obra más allá del caballete para crear murales de gran escala, incluyendo uno que supera los 224 m². Su arte, profundamente humanista y poético, ha sido expuesto en Latinoamérica, Estados Unidos y Europa, logrando resonar con audiencias de distintas culturas. La unión de sus talentos como pintor, compositor y músico lo convierte en un creador integral.`}),(0,R.jsx)(`blockquote`,{className:`blockquote cita`,children:(0,R.jsx)(`p`,{children:`“Mis dibujos se convierten en canciones, y mis canciones se llenan de color. Es una relación necesaria e inevitable.”`})}),(0,R.jsx)(`p`,{children:`Virgilio Arrieta es un artista y cantautor cuya obra trasciende las fronteras de lo visual y lo sonoro. Su legado, profundamente arraigado en las tradiciones venezolanas, celebra la belleza de la vida cotidiana, la dualidad del ser humano y el poder del arte para conectar corazones y culturas. Su trayectoria, marcada por el amor a su país y su búsqueda constante de excelencia, lo consolida como una de las figuras más destacadas del panorama artístico y cultural venezolano.`}),(0,R.jsx)(`h3`,{children:`Algunas distinciones`}),(0,R.jsxs)(`ul`,{children:[(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`2007 - Galardón `,(0,R.jsx)(`b`,{children:`"Homenaje al Talento Barquisimetano`}),`, Instituto Pedagógico "Luis Beltrán Prieto Figueroa", Barquisimeto, Edo. Lara.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsx)(`p`,{children:`2006 - Epónimo de Todos los Egresados de la XXV Promoción, Universidad Yacambú, Barquisimeto, Edo. Lara.`})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`2004 - Reconocimiento `,(0,R.jsx)(`b`,{children:`"Conociendo Nuestras Raíces"`}),`, Universidad Centro Occidental Lisandro Alvarado (UCLA), Barquisimeto, Edo. Lara.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`Recibe Diploma `,(0,R.jsx)(`b`,{children:`"Homenaje del Pueblo Limonense"`}),`, Alcaldía del Municipio Mario Briceño Iragorry, El Limón, Edo. Aragua.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`2001 - `,(0,R.jsx)(`b`,{children:`Embajador Cultural del Estado Lara`})]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`1999 - Recibe Orden `,(0,R.jsx)(`b`,{children:`"General Juan Jacinto Lara"`}),` en su Primera Clase, otorgada por el gobernador del estado, Barquisimeto, Edo. Lara.`]})}),(0,R.jsx)(`li`,{children:(0,R.jsxs)(`p`,{children:[`1994 - `,(0,R.jsx)(`b`,{children:`Premio Nacional de Folklore`}),` en su Única Clase, otorgado por el Grupo Cultural Tintorero, Barquisimeto, Edo. Lara`]})})]})]})}function Jn({img:e,title:t,songs:n=[]}){return(0,R.jsx)(`div`,{className:`card disco-card m-1`,children:(0,R.jsxs)(`div`,{className:`card-body`,children:[(0,R.jsx)(`img`,{src:e,className:`card-img`,alt:t}),(0,R.jsx)(`h5`,{className:`mt-2 mb-0`,children:t}),(0,R.jsx)(`div`,{className:`list-group mt-2`,children:n.map(e=>(0,R.jsx)(Dn,{to:`/cancion/${e.slug}`,className:`list-group-item list-group-item-action`,children:e.titulo},e.slug))})]})})}var Yn=`/VirgilioArrieta/assets/UnCaminoYUnaEstrella-CpsHkz02.webp`,Xn=`/VirgilioArrieta/assets/ArcillaCaminoYSol-DD_mtSMk.webp`,Zn=[{slug:`a-quien-no-le-ha-pasado`,imagen:Yn,titulo:`A quién no le ha pasado`,letra:`Cuando la luna levanta
+                Hasta el centro de la noche
+                Y una estrella le da besos
+                Alla por el horizonte
+                Dime tu amigo mio
+                Si a ti te pasa lo mismo
+                Que el momento te convierte
+                En presa fácil del amor
+                Dime tu amigo mio
+                Si a ti te pasa lo mismo
+                Que el momento te convierte
+                En presa fácil del amor
 
-        Es guitarra en LA mayor
-        Compañero para andar caminos
-        Una flor en el ojal
-        Y la copa que derrama vino
+                A quien, no le ha pasado
+                Que sin estarlo buscando
+                Sin saber donde ni cuando
+                En el alma se le mete una mirada
+                Y quien puede aguantarse
+                Con una flecha al costado
+                A volver a enamorarse`,historia:``},{slug:`un-camino-y-una-estrella`,imagen:Yn,titulo:`Un camino y una estrella`,letra:`Hoy puedo jurar que tengo
+                Un camino y una estrella
+                Y puedo jurar que tengo
+                Como mujer la mas bella
+                Y puedo jurar que tengo un amor
+                Como el que nadie ha tenido jamás
+                Y jurar que oigo los pasos
+                De mi hijo al caminar
+                Hoy que esta cumpliendo años
+                A cosa linda caray
 
-        Quién puede decir que el caroreño
-        No es del amor el dueño
-        Del romance y la canción
-        Si Dios entre sol y guirnaldas
-        Con mil versos y guitarra
-        Le moldeó su corazón
+                Besos sabrosos
+                A caramelo
+                Oye muchacho
+                Cuanto te quiero
+                Piel quemadita
+                como la arcilla
+                Y la boca brillosita
+                De arepa con mantequilla
 
-        Puede ser que el mar
-        Se seque alguna vez
-        Que el cielo parta en dos
-        Que falle la razón
-        Pero nunca la amistad
-        De un caroreño`,historia:``},{slug:`lara-es-una-sola`,imagen:Xn,titulo:`Lara es una sola`,letra:`Yo soy un buen tocuyano
-        Soy de Duaca soy de Quibor
-        De Carora Cabudare
-        Santa Rosa y de Cubiro
-        Soy también de Curarigua
-        Soy el canto de Don Pío
-        Porque Lara es una sola
-        Como las aguas del río
+                Corre tras el perro
+                Tira la pelota
+                Tiene a los abuelos
+                Sudando la gota
+                Juega con la brisa
+                Es un papagayo
+                Es un capullito
+                En las flores de mayo`,historia:``},{slug:`como-luz-en-agua-clara`,imagen:Yn,titulo:`Como luz en agua clara`,letra:`Llegaste casi en silencio
+                A mi mañana temprana
+                Como luz en agua clara
+                Como besito chiquito
+                Como besito chiquito
+                Escondido y apurado
+                Como besito chiquito
+                Escondido y apurado
 
-        Yo soy un buen tocuyano
-        Soy de Duaca soy de Quibor
-        De Carora Cabudare
-        Santa Rosa y de Cubiro
-        Soy también de Siquisique
-        Cardenal de tierra adentro
-        Vibro con un tamunangue
-        Ah mundo Barquisimeto
+                Y por eso
+                Este canto que te ofrezco
+                Lleva polvo del camino
+                Lleva frescura e sabana
+                Por ese amor florecido
+                Cuando el sol se iba a su lecho
+                Y te cruzaste conmigo
+                Y esa mirada bonita
+                Dejo mi pecho prendido
 
-        Yo soy hijo de la tierra
-        Donde el sol con sus hechizos
-        Se va metiendo en la tarde
-        Y un montón de pajaritos
-        Entre las tunas y el monte
-        Se entregan para el romance
-        Si hace falta más ternura
-        La luna llega al instante
+                Juntos regamos la siembra
+                Y hasta el árbol prohibido
+                Me parece fuera un sueño
+                Que aquí te tenga conmigo
+                Y entre mis brazos te sienta
+                Como ese sol encendido
+                Deja mecerse el chinchorro
+                Aunque el mecate haga ruido
 
-        Ah tierra pa ser hermosa
-        Porque Dios lo quiso así
-        Quién no se siente orgulloso
-        Por haber nacido aquí
-        Porque Lara es una sola
-        Como también mi país
+                Recuerdo para esa noche
+                La luna estaba clarita
+                Y no pude compararla
+                Con tu mirada bonita
+                Porque unos ojos tan lindos
+                Ni la luna los imita
+                Porque unos ojos tan lindos
+                Ni la luna los imita
 
-        Mi alma se va en la brisa
-        Y entre el paisaje reseco
-        Descubre una margarita
-        Sin deshojar por el tiempo
-        Porque el amor a estos montes
-        No es para echarlo a la suerte
-        El que nace en esta tierra
-        Es pueblo canción y gente`,historia:``},{slug:`yo-que-no-he-nacido-aqui`,imagen:Xn,titulo:`Yo que no he nacido aquí`,letra:`Luces y sombras
-        Las seis de la tarde
-        Surgen del tiempo
-        Del sol y del aire
-        La magna belleza
-        Que sueña que vive
-        En lo incalculable
-        Tras de los cerros
-        Y como gigantes
-        Nubes en rojo
-        Y en bronces brillantes
+                Y por eso
+                Este canto que te ofrezco
+                Lleva polvo del camino
+                Lleva frescura e sabana
+                Por ese amor florecido
+                Cuando el sol se iba a su lecho
+                Y te cruzaste conmigo
+                Y esa mirada bonita
+                Dejo mi pecho prendido
 
-        Yo
-        Que no he nacido aquí
-        Puedo jurar que la quiero
-        Y, Jurar que soy feliz
-        Desde que
-        Pise este suelo
+                Juntos regamos la siembra
+                Y hasta el árbol prohibido
+                Me parece fuera un sueño
+                Que aquí te tenga conmigo
+                Y entre mis brazos te sienta
+                Como ese sol encendido
+                Deja mecerse el chinchorro
+                Aunque el mecate haga ruido`,historia:``},{slug:`todo-lo-prohibido`,imagen:Yn,titulo:`Todo lo prohibido`,letra:`Cuando pasó
+                Dejó la brisa perfumadita
+                Y le entregué
+                Echo el tonto una miradita
+                No pa’ que se enamorara
+                No para que me quisiera
+                Algo me dice
+                Que tiene dueño
+                Algo me dice
+                Que me enamoré
 
-        Yo
-        Que no he nacido aquí
-        Vibro con un tamunangue
-        Y, lo que Don Pio canto
-        Es como una canción
-        Que repito incesante
+                Por qué será
+                Que todo lo prohibido
+                Por qué será
+                Deja un dulcito en la boca
+                Por qué será
+                Que por siempre te provoca
+                Dímelo tú
+                De aquel amor escondido
 
-        No es fantasía
-        No es un hechizo
-        Tampoco es un sueño
-        No
-        Lo que pasa es que Dios
-        Sembró en Lara el amor
-        Y nació un paraíso`,historia:``},{slug:`el-carretero`,imagen:Xn,titulo:`El carretero`,letra:`Con su caballo marrón
-        Y ancho sombrero
-        Así recuerdo feliz
-        Al carretero
-        Es imposible olvidar
-        Aquellos tiempos
-        Que se han grabado
-        Aqui muy dentro
+                Déjame decirte vida
+                Quítame la tentación
+                Ella me mira bonito
+                Y a mi me sobra el amor
+                Déjame decirte vida
+                Quítame la tentación
+                Ella me mira bonito
+                Y a mi me sobra el amor
 
-        El carretero de la 28
-        Iba cargando esperanzas
-        Y malojillo
-        Y sin pensarlo
-        Y sin quererlo si quiera
-        A la niñez de la cuadra
-        Le daba brillo
+                Cuando pasó
+                Dejó la brisa perfumadita
+                Y la miré
+                De arriba a abajo toda todita
+                No pa’ que se enamorara
+                No para que me quisiera
+                Algo me dice
+                Que tiene dueño
+                Algo me dice
+                Que me enamoré
 
-        La muchachada le esperaba
-        Para verle pasar
-        Y yo anhelaba con montarme
-        Para una cuadra pasear
-        Puedo jurar que esa vivencia
-        Esta en mi alma metida
-        Como una flor
-        Que tiene olor a buena vida`,historia:``},{slug:`sanare`,imagen:Xn,titulo:`Sanare`,letra:`Sanare
-        Pedacito de mi cielo
-        De tardecita
-        Parece que en tus casitas
-        Anidaran los luceros
-        Y en cada calle
-        El amor toca tu talle
-        Para decirte te quiero
+                Por qué será
+                Que todo lo prohibido
+                Por qué será
+                Deja un dulcito en la boca
+                Por qué será
+                Que por siempre te provoca
+                Dímelo tú
+                De aquel amor escondido
 
-        Y en tu serranías
-        De eso si puedo dar fe
-        Una semilla es la prenda
-        La trilla tuesta y molienda
-        Colador taza y café
+                Déjame decirte vida
+                Quítame la tentación
+                Ella me mira bonito
+                Y a mi me sobra el amor
+                Déjame decirte vida
+                Quítame la tentación
+                Ella me mira bonito
+                Y a mi me sobra el amor`,historia:``},{slug:`cuando-uno-anda-apurado`,imagen:Yn,titulo:`Cuando uno anda apurado`,letra:`Hay que ver
+                Que cuando uno anda apurao
+                Hay que ver
+                Todo el mundo se atraviesa
 
-        Si uno escogiera
-        Donde nacer yo diría
-        Que me hubieses visto un dia
-        Desde tu vientre crecer
-        Y en mis canciones
-        Escribiría tu historia
-        Pues tendría en la memoria
-        Cada parte de tu piel
+                Hay que ver
+                Que cuando uno anda apurao
+                Hay que ver
+                Todo el mundo se atraviesa
 
-        Sanare
-        Pedacito de mi cielo
-        Nadie me quita
-        Esa ilusión bien bonita
-        De cantarte como quiero
-        Pues tu me hechizas
-        Y haces latir bien deprisa
-        A este corazón bien sincero
+                Una vieja
+                Una gandola
+                Un perro
+                Una bicicleta
+                Y uno que quiere llegar
+                Pisa a fondo la chancleta
+                El muchacho que va atrás
+                Casi se le abre la puerta
+                Y la mujer se aprovecha
+                Te forma una cantaleta
+                Y uno se pone tapao
+                Y le manda a calla esa jeta
+                Y uno se pone tapao
+                Y le manda a calla esa jeta
 
-        Y en tu serranías
-        De eso si puedo dar fe
-        Una semilla es la prenda
-        La trilla tuesta y molienda
-        Colador taza y cafe
-        Si uno escogiera
-        Donde nacer yo diría
-        Que me hubieses visto un dia
-        Desde tu vientre crecer
-        Y en mis canciones
-        Escribiría tu historia
-        Pues tendría en la memoria
-        Cada parte de tu piel
+                Hay que ver
+                La apuradera no es muy buena
+                Hay que ver
+                La apuradera no es muy buena
+                El carro y la carretera
+                Se ponen que echan candela
+                Y el humano se transforma
+                En la peor de las fieras
 
-        Sanare
-        Pedacito de mi cielo`,historia:``},{slug:`las-cosas-bellas-de-lara`,imagen:Xn,titulo:`Las cosas bellas de Lara`,letra:`Yo le quiero decir a usted
-        Que un mondonguito de chivo
-        Unas arepas sabrosas
-        Hechas con maíz molido
-        El picante de chirel
-        Y la acema tocuyana
-        Una muchacha bonita
-        Y el suero hecho en tapara
-        Yo le quiero decir a usted
-        Las cosas bellas de Lara
+                Hay que ver
+                Que cuando uno anda apurao
+                Hay que ver
+                Todo el mundo se atraviesa
 
-        Yo le quiero decir a usted
-        Que un cafecito cerrero
-        El Cardenales bateando
-        Para embazarse primero
-        El golpe y el tamunangue
-        Donde naciera Don Pío
-        El crepúsculo en la tarde
-        Amor gente y buena cara
-        Yo le quiero decir a usted
-        Las cosas bellas de Lara
+                Hay que ver
+                Que cuando uno anda apurao
+                Hay que ver
+                Todo el mundo se atraviesa
 
-        Métase a los pueblos
-        Y verá que tengo la razón
-        Tómese un guarapo e’ caña
-        Con un toque de limón
-        El limón le limpia el alma
-        Y el guarapo el corazón
+                Una luz en un perol
+                Bien roja se queda quieta
+                Y uno que quiere llegar
+                Pisa a fondo la chancleta
+                Con los ojos mas brotados
+                Que sapo pisao e carreta
+                El corazón se te agita
+                La sangre se te calienta
+                Por eso creo que es mejor
+                Vendo este peazo e camioneta
+                Por eso creo que es mejor
+                Vendo este peazo e camioneta
 
-        Métase a los pueblos
-        Y verá que tengo la razón
-        Tómese un guarapo e’ caña
-        Con un toque de limón
-        El limón le limpia el alma
-        Y el guarapo el corazón
+                Hay que ver
+                La apuradera no es muy buena
+                Hay que ver
+                La apuradera no es muy buena
+                El carro y la carretera
+                Se ponen que echan candela
+                Y el humano se transforma
+                En la peor de las fieras`,historia:``},{slug:`quien-como-yo`,imagen:Yn,titulo:`Quién como yo`,letra:`Quizás porque ya las canas
+                Están cubriendo mi pelo
+                Y que la vida es muy corta
+                Para lo que yo te quiero
+                Me estoy haciendo preguntas
+                Sin encontrarle respuestas
+                A mi garganta enmudecida
+                Queriendo gritar con fuerzas
 
-        ¡Jeje Epa ah mundo Don Pio, que pueblo tan bonito tienes!
+                Quién te llenara de besos
+                Quién te hará sentir amada
+                Y quien llevara las flores
+                A mi última morada
+                Quien jugara con mi perro
+                Y quien dormirá en mi cama
+                Y quien guardara en silencio
+                Secretos sobre mi almohada
+                Quien se inspirara contigo
+                Para escribir las canciones
+                Y quien se pondrá mi abrigo
+                Y mis nueve pantalones
+                Y quien llenara tu vida
+                De esperanzas e ilusiones
+                Y quien dará a nuestros hijos
+                De noche sus bendiciones
 
-        Yo le quiero decir a usted
-        Que un mondonguito de chivo
-        Unas arepas sabrosas
-        Hechas con maíz molido
-        El picante de chirel
-        Y la acema tocuyana
-        Una muchacha bonita
-        Y el suero hecho en tapara
-        Yo le quiero decir a usted
-        Las cosas bellas de Lara
+                Ya tengo el alma impregnada
+                Con el sabor de tus besos
+                Y que de siempre tu llama de amor
+                Me quema por dentro
+                Y si nos queremos tanto
+                Porque no somos eternos
+                Nunca podre imaginar
+                Que otro pueda ser tu dueño
 
-        Yo le quiero decir a usted
-        Que con arcilla de Quibor
-        Hizo Dios al primer hombre
-        Y con un soplo divino
-        Le puso un cuatro en el alma
-        Y en la voz un canto fino
-        Y como escaseaba el agua
-        Se buscó un cisal en Cuara
-        Y con el cocuy de penca
-        Entonces lo bautizara
+                Cuando se cierren mis ojos
+                Para el eterno descanso
+                Te pido beses mis labios
+                Tambien yo estaré llorando
+                Y me quedare en tu vida
+                Pues te dejare los pasos
+                Mis canciones y mis hijos
+                Los triunfos y los fracasos`,historia:`"Quién como yo” es el nombre de una gaita que se ha sumado al sentir de los venezolanos,ganando un espacio en sus corazones… algunos la llaman “la gaita de los nueve pantalones”.
 
-        Métase a los pueblos
-        Y verá que tengo la razón
-        Tómese un guarapo e’ caña
-        Con un toque de limón
-        El limón le limpia el alma
-        Y el guarapo el corazón
-        Métase a los pueblos
-        Y verá que tengo la razón
-        Tómese un guarapo e’ caña
-        Con un toque de limón
-        El limón le limpia el alma
-        Y el guarapo el corazón
+A menudo me preguntan cómo se originó, cómo la compuse, cuál fue la motivación. Siempre lo digo… es una gaita basada en el amor por todos aquellos que queremos y que deseamos no se vayan nunca.
 
-        ¡Qué lindo!`,historia:``},{slug:`arcilla-camino-y-sol`,imagen:Xn,titulo:`Arcilla camino y sol`,letra:`Su alma es una canción
-        Arcilla camino y sol
-        Requinto cuatro y tambor
-        Son casi como sus hijos
-        Yo trato de describir
-        Yo trato de describir
-        A un amigo
+Llegué en marzo del 76 a Barquisimeto a estudiar, como muchos que salieron a otros estados con el propósito de formarse y cargados de sueños. Aunque iba a estudiar Ingeniería Electrónica, desde niño ya me atraía el arte, la pintura y la música. Para ese entonces, de manera autodidacta, pintaba; me acompañaba con la guitarra en algunas canciones y había compuesto mi primera canción allá en ese pueblecito donde nací, paso obligatorio hacia la bahía de Cata, llamado El Limón, a unos 5 km de Maracay. Todas estas vivencias tienen que ver con la letra y lo que luego ella describe.
 
-        A ese larense de verdad
-        El del garrote encabullao
-        El de las tunas y el cizal
-        El que defiende al cardenal
-        El que en las tardes siente el sol
-        Que se le mete en el alma
-        El que respira identidad
-        Cuando una cabra a su crio amamanta
+Culminando el primer semestre, me avisan que a mi padre lo habían hospitalizado y un mes después… nos deja. Su despedida, a pesar del dolor, fue amorosa. Muchos de sus amigos y familiares contaron hermosas anécdotas, palabras de agradecimiento, bendiciones y le dedicaron algunas canciones, lo que hizo de aquel momento un hermoso reconocimiento a un ser humano, a un buen padre, campesino, humilde y sencillo. Esa vivencia me dejó un sentimiento especial y algunas preguntas. Así… regreso de nuevo a clases en Barquisimeto.
 
-        El que acompaña en procesión
-        Cada 14 de Enero
-        A su patrona mayor
-        De azul de blanco y sombrero
+Pasan algunos años y en el 80 conozco a Gloria Esperanza, quien hoy es mi esposa, y recién graduados nos casamos en el 83. En esa década nacen nuestros dos hijos. El estar graduado, con la bella familia y desarrollándome como pintor y compositor me hizo sentir feliz y pleno. Y es en el año 86 cuando se juntan los recuerdos con los días felices que vivía y mis sueños a futuro… surgen las preguntas: ¿Llegaré a ser un artista reconocido? Y si así fuera, ¿Cómo sería mi despedida?, ¿Tan sentida y amorosa como la de mi padre? ¿Y mi esposa y mis hijos?, ¿Qué pasará después? Tenía en mis manos la guitarra, como acostumbro en los ratos libres, y comencé a escribir…
 
-        Viva el larense de verdad
-        Viva ese noble y gran señor
-        Viva ese ejemplo del amor
-        Viva mi amigo mi hermano`,historia:``},{slug:`bajo-la-neblina`,imagen:Xn,titulo:`Bajo la neblina`,letra:`Cada vez que voy a mi pueblo
-        En Paso Real yo suspiro
-        Pues se despierta en mi alma
-        Todo el amor por Cubiro
-        Y Dios desde las alturas
-        Pinta el paisaje que miro
-        El verde de las montañas
-        Lo mezcla con los azules
-        Para matizar el cielo
-        Entre una y otra nube
-        Y el encanto y la belleza
-        En ese instante se unen
+“Quizás porque ya las canas están cubriendo mi pelo
+Y que la vida es muy corta para lo que yo te quiero
+Me estoy haciendo preguntas sin encontrarle respuesta,
+Mi garganta enmudecida
+Queriendo gritar con fuerza…"
+Cada frase, cada verso llegó de manera fluida y estuvo lista en media hora quizá… así… tal cual se conoce.
 
-        La brisa del mil flores, el aroma
-        Se desliza por las lomas
-        Y se anida en la placita
-        La siembra con espejos de laguna
-        Le permiten a la luna
-        Que se mire la carita
+La graba por primera vez la agrupación Grey Zuliana, cantando Edinson Salazar, logrando ser gaita del año regional. Tres años más tarde Los Morillos, cantando Argenis Carruyo, y dos años después Neguito Borjas… hoy sigue sonando en sus tantas versiones… y agradecido yo también la canto.`},{slug:`yo-que-no-he-nacido-aqui`,imagen:Yn,titulo:`Yo que no he nacido aqui`,letra:`Luces y sombras
+                Las seis de la tarde
+                Surgen del tiempo
+                Del sol y del aire
+                La magna belleza
+                Que sueña que vive
+                En lo incalculable
+                Tras de los cerros
+                Y como gigantes
+                Nubes en rojo
+                Y en bronces brillantes
 
-        Coqueta la neblina se desplaza
-        Mientras que dos arcoiris
-        La cortejan y la abrazan
-        Su gente sencilla y abrigada
-        Es la mejor de este mundo
-        Es lluvia de agua bendita
+                Yo
+                Que no he nacido aquí
+                Puedo jurar que la quiero
+                Y, Jurar que soy feliz
+                Desde que
+                Pise este suelo
 
-        Cubiro, Cubiro
-        Te estoy queriendo Cubiro
-        Eres el aire
-        Pueblo mio que respiro
-        Cubiro, Cubiro
-        Te estoy queriendo Cubiro
-        El tiempo, la niñez que nunca olvido`,historia:``},{slug:`gracias-papa`,imagen:Xn,titulo:`Gracias papá`,letra:`Gracias papá
-        Por venir a esta tierra
-        Y por aceptar
-        Lo que Dios decidiera
-        Por cree en la mujer
-        Que hoy es mi mamá
-        Gracias a los dos
-        Por permitir
-        Que yo aquí naciera
+                Yo
+                Que no he nacido aquí
+                Vibro con un tamunangue
+                Y, lo que Don Pio canto
+                Es como una canción
+                Que repito incesante
 
-        Soy un larense de corazón
-        Soy un larense con mucho amor
-        Yo soy larense
-        Porque Lara está en mis venas
-        Repica el cuatro suena el tambor
-        Y en una nube escribe el sol
-        Que Lara es la majestad de Venezuela
+                No es fantasía
+                No es un hechizo
+                Tampoco es un sueño
+                No
+                Lo que pasa es que Dios
+                Sembró en Lara el amor
+                Y nació un paraíso`,historia:``},{slug:`la-luna-parece-un-mango`,imagen:Yn,titulo:`La luna parece un mango`,letra:`Por qué cantarán los gallos
+                A las cinco e’ la mañana
+                Tralay laralay
+                A las cinco e’ la mañana
+                Por que Juan duerme en suelo
+                Y por que Pedro en una cama
+                Tralay laralay
+                Por que Pedro en una cama
 
-        Yo soy larense de corazón
-        Pero larense con mucho amor
-        Yo soy larense
-        Porque Lara está en mis venas
-        Repica el cuatro suena el tambor
-        Y en una nube escribe el sol
-        Que Lara es la majestad de Venezuela
+                La luna parece un mango
+                Pico e’ loro madurito
+                Ay quien volara tan alto
+                Para darle un mordisquito
+                Laray laralay
+                Para darle un mordisquito`,historia:``},{slug:`mi-padre-mi-amigo`,imagen:Yn,titulo:`Mi padre mi amigo`,letra:`Papá si te vas cuando regresas
+                Perdóname si te espero
+                Pero es que yo te quiero, papá
 
-        Gracias papá
-        Por venir a esta tierra
-        Eres para mi
-        Lo mejor de mi escuela
-        Orgulloso estoy de ti
-        Como también de mi país
-        Gracias a los dos
-        Por permitir
-        Que yo aquí naciera
+                También te quiero mucho
+                Lo sabes muy bien
+                Me llevo tus besitos
+                Y el olor de tu piel
+                Por favor píntale a mamá
+                Con tus creyones
+                Un cielo azul
+                Llenito de corazones
+                Y cántale mis canciones de amor
 
-        Yo soy larense de corazón
-        Yo soy larense con mucho amor
-        Yo soy larense
-        Porque Lara está en mis venas
-        Repica el cuatro suena el tambor
-        Y en una nube escribe el sol
-        Que Lara es la majestad de Venezuela
+                Cómo hacer para que se quede
+                Mi padre mi amigo
+                Que tengo que hacer
+                Para que estés en mis noches
+                Me acuestes me arropes
+                Que debo hacer
+                Cómo hacer para que se quede
+                Mi padre mi amigo
+                Que tengo que hacer
+                Voy a cumplir las tareas
+                Haré lo que quieras
+                Quédate
 
-        Yo soy larense de corazón
-        Yo soy larense con mucho amor
-        Yo soy larense
-        Porque Lara está en mis venas
-        Repica el cuatro suena el tambor
-        Y en una nube escribe el sol
-        Que Lara es la majestad de Venezuela`,historia:``},{slug:`un-larense-canta`,imagen:Xn,titulo:`Un larense canta`,letra:`Nací lejos de aqui
-        De niño te busqué
-        Y entre mis libros te guardé
-        En un mapa hermoso
-        De papel, de papel
-        Tantas cosas de ti
-        Mi padre me contó
-        Y yo soñaba con sus palabras
-        Tras la lagrimita que escapó
+                Papá si te vas cuando regresas
+                Por qué tan grandes maletas
+                Y por qué tantas ganas de llorar
 
-        Me pude imaginar
-        Como encontrarte
-        Siguiendo un sol
-        Un bellos sol crepuscular
-        Ahora es verdad
-        No estoy soñando
-        Cardenal cujíes
-        Tunas que se queman de color
-        Gente desplegando tanto amor
+                La vida tiene cosas
+                Sin explicación
+                Tú eres un cometa
+                Y ella un ventarrón
+                Por favor píntale a mamá
+                Con tus creyones
+                Un cielo azul
+                Llenito de corazones
+                Y cántale mis canciones de amor
 
-        Y es que a mi padre
-        Le faltó decir que Lara
-        Es folcror cuna
-        Y canción venezolana
-        Y es que a mi padre
-        Le faltó decirme que
-        Quien llega a Lara
-        Nunca mas se va
+                Cómo hacer para que se quede
+                Mi padre mi amigo
+                Que tengo que hacer
+                Para que estés en mis noches
+                Me acuestes me arropes
+                Que debo hacer
 
-        Sobre un atardecer
-        Un cuatro y una flor
-        La serenata nunca se olvida
-        Y un larense canta
-        A su amor`,historia:``},{slug:`como-luna-de-abril`,imagen:Xn,titulo:`Como luna de abril`,letra:`La mujer que es de aquí
-        Es todita bella
-        La mujer que es de aquí
-        Es toda una estrella
-        Es la brisa el camino y el horizonte
-        Y es natural
-        Como la flor de nuestros montes
+                Cómo hacer para que se quede
+                Mi padre mi amigo
+                Que tengo que hacer
+                Voy a cumplir las tareas
+                Haré lo que quieras
+                Quédate
+                Quédate`,historia:``},{slug:`con-el-mismo-amor-de-siempre`,imagen:Yn,titulo:`Con el mismo amor de siempre`,letra:`Aquí la voy a esperar
+                La esperaré para siempre
+                Aquí la voy a esperar
+                Aquí la voy a esperar
+                Con el mismo amor de siempre
 
-        La mujer es dulcita
-        Como la caña
-        La mujer es agüita
-        De la montaña
-        La mujer es el cielo
-        Que se ha pintado
-        Para tenerme aquí
-        Bien enamorado
+                Aquí la voy a esperar
+                La esperaré para siempre
+                Aquí la voy a esperar
+                Aquí la voy a esperar
+                Con el mismo amor de siempre
 
-        Y es que esta tierra da
-        Una mujer asi
-        ¡Oye! dulce, bonita
-        Como la luna de Abril
+                Deja que se vaya
+                Que agarre camino adentro
+                Que caminando la vida
+                Se llena de sentimiento
+                Deja que se vaya
+                No reniegues de la suerte
+                Que si de verdad te quiere
+                De ahí mismito se devuelve
 
-        Le pido a Dios que me deje aquí
-        En esta tierra encantada
-        Le pido a Dios que me deje
-        En esta tierra de Lara
-        Para ver como es el cielo
-        Como una nube de caramelo
-        Para disfrutar en grande
-        Los arreboles en cada tarde
-        Y bailar lo mas que aguante
-        Un golpe alegre y un tamunangue
-        Para darle a cada pueblo
-        Con mis canciones y mi amor
-        Amor eterno
+                Deja que se vaya
+                Que agarre camino adentro
+                Que caminando la vida
+                Se llena de sentimiento
+                Deja que se vaya
+                No reniegues de la suerte
+                Que si de verdad te quiere
+                De ahí mismito se devuelve
 
-        Le pido a Dios que me deje aquí
-        En esta tierra encantada
-        Le pido a Dios que me deje
-        En esta tierra de Lara
-        Para ver como es el cielo
-        Como una nube de caramelo
-        Para disfrutar en grande
-        Los arreboles en cada tarde
-        Y bailar lo mas que aguante
-        Un golpe alegre y un tamunangue
-        Para darle a cada pueblo
-        Con mis canciones
-        Amor eterno`,historia:``},{slug:`tierra-bendita`,imagen:Xn,titulo:`Tierra Bendita`,letra:`Orgullosos de nacer
-        En esta tierra bendita
-        De las tunas del golpe
-        Y de la acemita
-        Orgullosos de sus tardes
-        Llenas de sol
+                Cuando haga frio
+                Recordará cada beso mío
+                Cuando haga frio
+                Recordará cada beso mío
+                Cuando su cuerpo quiera querer
+                Le sobrarán
+                Le sobrarán
+                Le sobrarán
+                Las ganas para volver
+                Le sobrarán
+                Le sobrarán
+                Le sobrarán
+                Las ganas para volver
 
-        Orgullosos cuando oímos
-        Que nos llaman guaros
-        Objetivo el amor
-        Y lo tenemos claro
-        Orgullosos de soñar
-        Y de creer en Dios
+                Cuando el amor es sincero
+                Mira, tu lo puedes dejar suelto
+                Es que si, que si te quiere chico
+                Se devuelve
+                Se devuelve`,historia:``}],Qn=[{slug:`con-alma-de-cantor`,imagen:Xn,titulo:`Con alma de cantor`,letra:`Tiene alma de cantor
+                De poeta de señor Don aire
+                Un constante soñador
+                Que no oculta el corazón a nadie
+                Siempre guarda una oración
+                Para llegar al creador y darle
+                Las gracias por la vida
 
-        Orgullosos de que el tamunangue
-        Sea fortuna de nuestro folclor
-        Orgullosos de que en Santa Rosa
-        Una virgen nos brinde su amor
-        Orgullosos de este suelo
-        Que nos ha dado todo
-        todo todo todo…
+                Es guitarra en LA mayor
+                Compañero para andar caminos
+                Una flor en el ojal
+                Y la copa que derrama vino
 
-        Orgullosos cuando oímos
-        Que nos llaman guaros
-        Objetivo el amor
-        Y lo tenemos claro
-        Orgullosos de soñar
-        Y de creer en Dios
+                Quién puede decir que el caroreño
+                No es del amor el dueño
+                Del romance y la canción
+                Si Dios entre sol y guirnaldas
+                Con mil versos y guitarra
+                Le moldeó su corazón
 
-        (Mi mamá nació en Carora
-        Y mi papá nació en Cubiro
-        Mi papá no
-        Pero tiene mucho tiempo aquí)
+                Puede ser que el mar
+                Se seque alguna vez
+                Que el cielo parta en dos
+                Que falle la razón
+                Pero nunca la amistad
+                De un caroreño`,historia:``},{slug:`lara-es-una-sola`,imagen:Xn,titulo:`Lara es una sola`,letra:`Yo soy un buen tocuyano
+                Soy de Duaca soy de Quibor
+                De Carora Cabudare
+                Santa Rosa y de Cubiro
+                Soy también de Curarigua
+                Soy el canto de Don Pío
+                Porque Lara es una sola
+                Como las aguas del río
 
-        Orgullosos de que el tamunangue
-        Sea fortuna de nuestro folclor
-        Orgullosos de que en Santa Rosa
-        Una virgen nos brinde su amor
-        Orgullosos de este suelo
-        Que nos ha dado todo
-        todo todo…
+                Yo soy un buen tocuyano
+                Soy de Duaca soy de Quibor
+                De Carora Cabudare
+                Santa Rosa y de Cubiro
+                Soy también de Siquisique
+                Cardenal de tierra adentro
+                Vibro con un tamunangue
+                Ah mundo Barquisimeto
 
-        Orgullosos cuando oímos
-        Que nos llaman guaros
-        Objetivo el amor
-        Y lo tenemos claro
-        Orgullosos de soñar
-        Y de creer en Dios`,historia:``}];function Qn(){return(0,R.jsxs)(`div`,{children:[(0,R.jsx)(`h2`,{children:`Música - Discografía`}),(0,R.jsx)(`p`,{children:`Te invitamos a sumergirte en su mundo sonoro y a descubrir el significado detrás de cada verso.`}),(0,R.jsx)(`p`,{children:`Cada canción cuenta una historia, un reflejo de sus experiencias, emociones y el estilo único que lo caracteriza.`}),(0,R.jsxs)(`div`,{className:`d-flex`,children:[(0,R.jsx)(Jn,{img:Yn,title:`Un Camino y Una Estrella`,songs:[`A quién no le ha pasado`,`Un camino y una estrella`,`Como luz en agua clara`,`Todo lo prohibido`,`Cuando uno anda apurao'`,`Quién como yo`,`Yo que no he nacido aquí`,`La luna parece un mango`,`Mi padre mi amigo`,`Con el mismo amor de siempre`]}),(0,R.jsx)(Jn,{img:Xn,title:`Arcilla, Camino y Sol`,songs:Zn})]})]})}function $n(){let{slug:e}=_t(),t=Zn.find(t=>t.slug===e);return(0,_.useEffect)(()=>{window.scrollTo(0,0)},[e]),t?(0,R.jsxs)(`div`,{className:`m-3`,children:[(0,R.jsx)(`img`,{src:t.imagen,alt:t.titulo,className:`disco-card mb-3`}),(0,R.jsx)(`h2`,{children:t.titulo}),(0,R.jsx)(`p`,{className:`normal-text`,children:t.letra}),t.historia&&(0,R.jsx)(`p`,{children:t.historia})]}):(0,R.jsx)(`p`,{children:`Canción no encontrada`})}function er(){return(0,R.jsx)(En,{children:(0,R.jsxs)(`div`,{className:`pagina-general`,children:[(0,R.jsx)(zn,{}),(0,R.jsxs)(Ht,{children:[(0,R.jsx)(Bt,{path:`*`,element:(0,R.jsx)(zt,{to:`/`})}),(0,R.jsx)(Bt,{path:`/`,element:(0,R.jsx)(Kn,{})}),(0,R.jsx)(Bt,{path:`/biografia`,element:(0,R.jsx)(qn,{})}),(0,R.jsx)(Bt,{path:`/musica`,element:(0,R.jsx)(Qn,{})}),(0,R.jsx)(Bt,{path:`/cancion/:slug`,element:(0,R.jsx)($n,{})})]}),(0,R.jsx)(Vn,{})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,R.jsx)(_.StrictMode,{children:(0,R.jsx)(er,{})}));
+                Yo soy hijo de la tierra
+                Donde el sol con sus hechizos
+                Se va metiendo en la tarde
+                Y un montón de pajaritos
+                Entre las tunas y el monte
+                Se entregan para el romance
+                Si hace falta más ternura
+                La luna llega al instante
+
+                Ah tierra pa ser hermosa
+                Porque Dios lo quiso así
+                Quién no se siente orgulloso
+                Por haber nacido aquí
+                Porque Lara es una sola
+                Como también mi país
+
+                Mi alma se va en la brisa
+                Y entre el paisaje reseco
+                Descubre una margarita
+                Sin deshojar por el tiempo
+                Porque el amor a estos montes
+                No es para echarlo a la suerte
+                El que nace en esta tierra
+                Es pueblo canción y gente`,historia:``},{slug:`yo-que-no-he-nacido-aqui`,imagen:Xn,titulo:`Yo que no he nacido aquí`,letra:`Luces y sombras
+                Las seis de la tarde
+                Surgen del tiempo
+                Del sol y del aire
+                La magna belleza
+                Que sueña que vive
+                En lo incalculable
+                Tras de los cerros
+                Y como gigantes
+                Nubes en rojo
+                Y en bronces brillantes
+
+                Yo
+                Que no he nacido aquí
+                Puedo jurar que la quiero
+                Y, Jurar que soy feliz
+                Desde que
+                Pise este suelo
+
+                Yo
+                Que no he nacido aquí
+                Vibro con un tamunangue
+                Y, lo que Don Pio canto
+                Es como una canción
+                Que repito incesante
+
+                No es fantasía
+                No es un hechizo
+                Tampoco es un sueño
+                No
+                Lo que pasa es que Dios
+                Sembró en Lara el amor
+                Y nació un paraíso`,historia:``},{slug:`el-carretero`,imagen:Xn,titulo:`El carretero`,letra:`Con su caballo marrón
+                Y ancho sombrero
+                Así recuerdo feliz
+                Al carretero
+                Es imposible olvidar
+                Aquellos tiempos
+                Que se han grabado
+                Aqui muy dentro
+
+                El carretero de la 28
+                Iba cargando esperanzas
+                Y malojillo
+                Y sin pensarlo
+                Y sin quererlo si quiera
+                A la niñez de la cuadra
+                Le daba brillo
+
+                La muchachada le esperaba
+                Para verle pasar
+                Y yo anhelaba con montarme
+                Para una cuadra pasear
+                Puedo jurar que esa vivencia
+                Esta en mi alma metida
+                Como una flor
+                Que tiene olor a buena vida`,historia:``},{slug:`sanare`,imagen:Xn,titulo:`Sanare`,letra:`Sanare
+                Pedacito de mi cielo
+                De tardecita
+                Parece que en tus casitas
+                Anidaran los luceros
+                Y en cada calle
+                El amor toca tu talle
+                Para decirte te quiero
+
+                Y en tu serranías
+                De eso si puedo dar fe
+                Una semilla es la prenda
+                La trilla tuesta y molienda
+                Colador taza y café
+
+                Si uno escogiera
+                Donde nacer yo diría
+                Que me hubieses visto un dia
+                Desde tu vientre crecer
+                Y en mis canciones
+                Escribiría tu historia
+                Pues tendría en la memoria
+                Cada parte de tu piel
+
+                Sanare
+                Pedacito de mi cielo
+                Nadie me quita
+                Esa ilusión bien bonita
+                De cantarte como quiero
+                Pues tu me hechizas
+                Y haces latir bien deprisa
+                A este corazón bien sincero
+
+                Y en tu serranías
+                De eso si puedo dar fe
+                Una semilla es la prenda
+                La trilla tuesta y molienda
+                Colador taza y cafe
+                Si uno escogiera
+                Donde nacer yo diría
+                Que me hubieses visto un dia
+                Desde tu vientre crecer
+                Y en mis canciones
+                Escribiría tu historia
+                Pues tendría en la memoria
+                Cada parte de tu piel
+
+                Sanare
+                Pedacito de mi cielo`,historia:``},{slug:`las-cosas-bellas-de-lara`,imagen:Xn,titulo:`Las cosas bellas de Lara`,letra:`Yo le quiero decir a usted
+                Que un mondonguito de chivo
+                Unas arepas sabrosas
+                Hechas con maíz molido
+                El picante de chirel
+                Y la acema tocuyana
+                Una muchacha bonita
+                Y el suero hecho en tapara
+                Yo le quiero decir a usted
+                Las cosas bellas de Lara
+
+                Yo le quiero decir a usted
+                Que un cafecito cerrero
+                El Cardenales bateando
+                Para embazarse primero
+                El golpe y el tamunangue
+                Donde naciera Don Pío
+                El crepúsculo en la tarde
+                Amor gente y buena cara
+                Yo le quiero decir a usted
+                Las cosas bellas de Lara
+
+                Métase a los pueblos
+                Y verá que tengo la razón
+                Tómese un guarapo e’ caña
+                Con un toque de limón
+                El limón le limpia el alma
+                Y el guarapo el corazón
+
+                Métase a los pueblos
+                Y verá que tengo la razón
+                Tómese un guarapo e’ caña
+                Con un toque de limón
+                El limón le limpia el alma
+                Y el guarapo el corazón
+
+                ¡Jeje Epa ah mundo Don Pio, que pueblo tan bonito tienes!
+
+                Yo le quiero decir a usted
+                Que un mondonguito de chivo
+                Unas arepas sabrosas
+                Hechas con maíz molido
+                El picante de chirel
+                Y la acema tocuyana
+                Una muchacha bonita
+                Y el suero hecho en tapara
+                Yo le quiero decir a usted
+                Las cosas bellas de Lara
+
+                Yo le quiero decir a usted
+                Que con arcilla de Quibor
+                Hizo Dios al primer hombre
+                Y con un soplo divino
+                Le puso un cuatro en el alma
+                Y en la voz un canto fino
+                Y como escaseaba el agua
+                Se buscó un cisal en Cuara
+                Y con el cocuy de penca
+                Entonces lo bautizara
+
+                Métase a los pueblos
+                Y verá que tengo la razón
+                Tómese un guarapo e’ caña
+                Con un toque de limón
+                El limón le limpia el alma
+                Y el guarapo el corazón
+                Métase a los pueblos
+                Y verá que tengo la razón
+                Tómese un guarapo e’ caña
+                Con un toque de limón
+                El limón le limpia el alma
+                Y el guarapo el corazón
+
+                ¡Qué lindo!`,historia:``},{slug:`arcilla-camino-y-sol`,imagen:Xn,titulo:`Arcilla camino y sol`,letra:`Su alma es una canción
+                Arcilla camino y sol
+                Requinto cuatro y tambor
+                Son casi como sus hijos
+                Yo trato de describir
+                Yo trato de describir
+                A un amigo
+
+                A ese larense de verdad
+                El del garrote encabullao
+                El de las tunas y el cizal
+                El que defiende al cardenal
+                El que en las tardes siente el sol
+                Que se le mete en el alma
+                El que respira identidad
+                Cuando una cabra a su crio amamanta
+
+                El que acompaña en procesión
+                Cada 14 de Enero
+                A su patrona mayor
+                De azul de blanco y sombrero
+
+                Viva el larense de verdad
+                Viva ese noble y gran señor
+                Viva ese ejemplo del amor
+                Viva mi amigo mi hermano`,historia:``},{slug:`bajo-la-neblina`,imagen:Xn,titulo:`Bajo la neblina`,letra:`Cada vez que voy a mi pueblo
+                En Paso Real yo suspiro
+                Pues se despierta en mi alma
+                Todo el amor por Cubiro
+                Y Dios desde las alturas
+                Pinta el paisaje que miro
+                El verde de las montañas
+                Lo mezcla con los azules
+                Para matizar el cielo
+                Entre una y otra nube
+                Y el encanto y la belleza
+                En ese instante se unen
+
+                La brisa del mil flores, el aroma
+                Se desliza por las lomas
+                Y se anida en la placita
+                La siembra con espejos de laguna
+                Le permiten a la luna
+                Que se mire la carita
+
+                Coqueta la neblina se desplaza
+                Mientras que dos arcoiris
+                La cortejan y la abrazan
+                Su gente sencilla y abrigada
+                Es la mejor de este mundo
+                Es lluvia de agua bendita
+
+                Cubiro, Cubiro
+                Te estoy queriendo Cubiro
+                Eres el aire
+                Pueblo mio que respiro
+                Cubiro, Cubiro
+                Te estoy queriendo Cubiro
+                El tiempo, la niñez que nunca olvido`,historia:``},{slug:`gracias-papa`,imagen:Xn,titulo:`Gracias papá`,letra:`Gracias papá
+                Por venir a esta tierra
+                Y por aceptar
+                Lo que Dios decidiera
+                Por cree en la mujer
+                Que hoy es mi mamá
+                Gracias a los dos
+                Por permitir
+                Que yo aquí naciera
+
+                Soy un larense de corazón
+                Soy un larense con mucho amor
+                Yo soy larense
+                Porque Lara está en mis venas
+                Repica el cuatro suena el tambor
+                Y en una nube escribe el sol
+                Que Lara es la majestad de Venezuela
+
+                Yo soy larense de corazón
+                Pero larense con mucho amor
+                Yo soy larense
+                Porque Lara está en mis venas
+                Repica el cuatro suena el tambor
+                Y en una nube escribe el sol
+                Que Lara es la majestad de Venezuela
+
+                Gracias papá
+                Por venir a esta tierra
+                Eres para mi
+                Lo mejor de mi escuela
+                Orgulloso estoy de ti
+                Como también de mi país
+                Gracias a los dos
+                Por permitir
+                Que yo aquí naciera
+
+                Yo soy larense de corazón
+                Yo soy larense con mucho amor
+                Yo soy larense
+                Porque Lara está en mis venas
+                Repica el cuatro suena el tambor
+                Y en una nube escribe el sol
+                Que Lara es la majestad de Venezuela
+
+                Yo soy larense de corazón
+                Yo soy larense con mucho amor
+                Yo soy larense
+                Porque Lara está en mis venas
+                Repica el cuatro suena el tambor
+                Y en una nube escribe el sol
+                Que Lara es la majestad de Venezuela`,historia:``},{slug:`un-larense-canta`,imagen:Xn,titulo:`Un larense canta`,letra:`Nací lejos de aqui
+                De niño te busqué
+                Y entre mis libros te guardé
+                En un mapa hermoso
+                De papel, de papel
+                Tantas cosas de ti
+                Mi padre me contó
+                Y yo soñaba con sus palabras
+                Tras la lagrimita que escapó
+
+                Me pude imaginar
+                Como encontrarte
+                Siguiendo un sol
+                Un bellos sol crepuscular
+                Ahora es verdad
+                No estoy soñando
+                Cardenal cujíes
+                Tunas que se queman de color
+                Gente desplegando tanto amor
+
+                Y es que a mi padre
+                Le faltó decir que Lara
+                Es folcror cuna
+                Y canción venezolana
+                Y es que a mi padre
+                Le faltó decirme que
+                Quien llega a Lara
+                Nunca mas se va
+
+                Sobre un atardecer
+                Un cuatro y una flor
+                La serenata nunca se olvida
+                Y un larense canta
+                A su amor`,historia:``},{slug:`como-luna-de-abril`,imagen:Xn,titulo:`Como luna de abril`,letra:`La mujer que es de aquí
+                Es todita bella
+                La mujer que es de aquí
+                Es toda una estrella
+                Es la brisa el camino y el horizonte
+                Y es natural
+                Como la flor de nuestros montes
+
+                La mujer es dulcita
+                Como la caña
+                La mujer es agüita
+                De la montaña
+                La mujer es el cielo
+                Que se ha pintado
+                Para tenerme aquí
+                Bien enamorado
+
+                Y es que esta tierra da
+                Una mujer asi
+                ¡Oye! dulce, bonita
+                Como la luna de Abril
+
+                Le pido a Dios que me deje aquí
+                En esta tierra encantada
+                Le pido a Dios que me deje
+                En esta tierra de Lara
+                Para ver como es el cielo
+                Como una nube de caramelo
+                Para disfrutar en grande
+                Los arreboles en cada tarde
+                Y bailar lo mas que aguante
+                Un golpe alegre y un tamunangue
+                Para darle a cada pueblo
+                Con mis canciones y mi amor
+                Amor eterno
+
+                Le pido a Dios que me deje aquí
+                En esta tierra encantada
+                Le pido a Dios que me deje
+                En esta tierra de Lara
+                Para ver como es el cielo
+                Como una nube de caramelo
+                Para disfrutar en grande
+                Los arreboles en cada tarde
+                Y bailar lo mas que aguante
+                Un golpe alegre y un tamunangue
+                Para darle a cada pueblo
+                Con mis canciones
+                Amor eterno`,historia:``},{slug:`tierra-bendita`,imagen:Xn,titulo:`Tierra Bendita`,letra:`Orgullosos de nacer
+                En esta tierra bendita
+                De las tunas del golpe
+                Y de la acemita
+                Orgullosos de sus tardes
+                Llenas de sol
+
+                Orgullosos cuando oímos
+                Que nos llaman guaros
+                Objetivo el amor
+                Y lo tenemos claro
+                Orgullosos de soñar
+                Y de creer en Dios
+
+                Orgullosos de que el tamunangue
+                Sea fortuna de nuestro folclor
+                Orgullosos de que en Santa Rosa
+                Una virgen nos brinde su amor
+                Orgullosos de este suelo
+                Que nos ha dado todo
+                todo todo todo…
+
+                Orgullosos cuando oímos
+                Que nos llaman guaros
+                Objetivo el amor
+                Y lo tenemos claro
+                Orgullosos de soñar
+                Y de creer en Dios
+
+                (Mi mamá nació en Carora
+                Y mi papá nació en Cubiro
+                Mi papá no
+                Pero tiene mucho tiempo aquí)
+
+                Orgullosos de que el tamunangue
+                Sea fortuna de nuestro folclor
+                Orgullosos de que en Santa Rosa
+                Una virgen nos brinde su amor
+                Orgullosos de este suelo
+                Que nos ha dado todo
+                todo todo…
+
+                Orgullosos cuando oímos
+                Que nos llaman guaros
+                Objetivo el amor
+                Y lo tenemos claro
+                Orgullosos de soñar
+                Y de creer en Dios`,historia:``}];function $n(){return(0,R.jsxs)(`div`,{children:[(0,R.jsx)(`h2`,{children:`Música - Discografía`}),(0,R.jsx)(`p`,{children:`Te invitamos a sumergirte en su mundo sonoro y a descubrir el significado detrás de cada verso.`}),(0,R.jsx)(`p`,{children:`Cada canción cuenta una historia, un reflejo de sus experiencias, emociones y el estilo único que lo caracteriza.`}),(0,R.jsxs)(`div`,{className:`d-flex`,children:[(0,R.jsx)(Jn,{img:Yn,title:`Un Camino y Una Estrella`,songs:Zn}),(0,R.jsx)(Jn,{img:Xn,title:`Arcilla, Camino y Sol`,songs:Qn})]})]})}function er({historia:e}){return e?(0,R.jsx)(`div`,{className:`card text-bg-dark mt-5`,children:(0,R.jsxs)(`div`,{className:`card-body`,children:[(0,R.jsx)(`h3`,{className:`card-title`,children:`Historia de una canción`}),(0,R.jsx)(`p`,{className:`normal-text`,children:e}),(0,R.jsx)(`p`,{className:`m-0 mt-3 text-end`,children:`Virgilio Arrieta`})]})}):null}function tr(){let{slug:e}=_t(),t=[...Zn,...Qn].find(t=>t.slug===e);return(0,_.useEffect)(()=>{window.scrollTo(0,0)},[e]),t?(0,R.jsxs)(`div`,{className:`m-3`,children:[(0,R.jsx)(`img`,{src:t.imagen,alt:t.titulo,className:`disco-card mb-3`}),(0,R.jsx)(`h2`,{children:t.titulo}),(0,R.jsx)(`p`,{className:`normal-text`,children:t.letra}),(0,R.jsx)(er,{historia:t.historia})]}):(0,R.jsx)(`p`,{children:`Canción no encontrada`})}function nr(){return(0,R.jsx)(En,{children:(0,R.jsxs)(`div`,{className:`pagina-general`,children:[(0,R.jsx)(zn,{}),(0,R.jsxs)(Ht,{children:[(0,R.jsx)(Bt,{path:`*`,element:(0,R.jsx)(zt,{to:`/`})}),(0,R.jsx)(Bt,{path:`/`,element:(0,R.jsx)(Kn,{})}),(0,R.jsx)(Bt,{path:`/biografia`,element:(0,R.jsx)(qn,{})}),(0,R.jsx)(Bt,{path:`/musica`,element:(0,R.jsx)($n,{})}),(0,R.jsx)(Bt,{path:`/cancion/:slug`,element:(0,R.jsx)(tr,{})})]}),(0,R.jsx)(Vn,{})]})})}(0,v.createRoot)(document.getElementById(`root`)).render((0,R.jsx)(_.StrictMode,{children:(0,R.jsx)(nr,{})}));
