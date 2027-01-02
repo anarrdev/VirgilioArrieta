@@ -3,6 +3,7 @@ import CardDisco from "../Elements/CardDisco"
 import PortadaUCYUE from "../assets/UnCaminoYUnaEstrella.webp"
 import PortadaACYS from "../assets/ArcillaCaminoYSol.webp"
 
+import { listaCancionesUCYUE } from "../data/DataUCYUE";
 import { listaCancionesACYS } from "../data/DataACYS";
 
 function Musica() {
@@ -18,18 +19,7 @@ function Musica() {
                 <CardDisco
                     img={PortadaUCYUE}
                     title="Un Camino y Una Estrella"
-                    songs={[
-                        "A quién no le ha pasado",
-                        "Un camino y una estrella",
-                        "Como luz en agua clara",
-                        "Todo lo prohibido",
-                        "Cuando uno anda apurao'",
-                        "Quién como yo",
-                        "Yo que no he nacido aquí",
-                        "La luna parece un mango",
-                        "Mi padre mi amigo",
-                        "Con el mismo amor de siempre"
-                    ]}
+                    songs={listaCancionesUCYUE}
                 />
 
 
