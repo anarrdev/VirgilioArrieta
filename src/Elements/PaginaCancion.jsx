@@ -1,11 +1,17 @@
 import { useParams } from 'react-router-dom';
 import { useEffect } from 'react';
 
+import HistoriaCancion from './HistoriaCancion';
+
+import { listaCancionesUCYUE } from '../data/DataUCYUE';
 import { listaCancionesACYS } from '../data/DataACYS';
 
 function PaginaCancion() {
     const { slug } = useParams();
-    const cancion = listaCancionesACYS.find((c) => c.slug === slug);
+    const cancion = [
+        ...listaCancionesUCYUE,
+        ...listaCancionesACYS
+    ].find((c) => c.slug === slug);
 
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -20,9 +26,9 @@ function PaginaCancion() {
             <img src={cancion.imagen} alt={cancion.titulo} className="disco-card mb-3" />
             <h2>{cancion.titulo}</h2>
             <p className='normal-text'>{cancion.letra}</p>
-            {cancion.historia && (
-                <p>{cancion.historia}</p>
-            )}
+            <HistoriaCancion
+                historia={cancion.historia}
+            />
         </div>
     )
 };
